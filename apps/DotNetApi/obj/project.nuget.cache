@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "B/ALQa9Xs4Q=",
+  "dgSpecHash": "20bgDSg9KVg=",
   "success": true,
   "projectFilePath": "/home/admin/Projects/Python/WebApiPerfromance/apps/DotNetApi/DotNetApi.csproj",
   "expectedPackageFiles": [
@@ -22,7 +22,10 @@
     "/home/admin/.nuget/packages/microsoft.extensions.primitives/6.0.0/microsoft.extensions.primitives.6.0.0.nupkg.sha512",
     "/home/admin/.nuget/packages/npgsql/9.0.2/npgsql.9.0.2.nupkg.sha512",
     "/home/admin/.nuget/packages/system.diagnostics.diagnosticsource/6.0.0/system.diagnostics.diagnosticsource.6.0.0.nupkg.sha512",
-    "/home/admin/.nuget/packages/system.runtime.compilerservices.unsafe/6.0.0/system.runtime.compilerservices.unsafe.6.0.0.nupkg.sha512"
+    "/home/admin/.nuget/packages/system.runtime.compilerservices.unsafe/6.0.0/system.runtime.compilerservices.unsafe.6.0.0.nupkg.sha512",
+    "/home/admin/.nuget/packages/microsoft.netcore.app.ref/9.0.23/microsoft.netcore.app.ref.9.0.23.nupkg.sha512",
+    "/home/admin/.nuget/packages/microsoft.aspnetcore.app.ref/9.0.23/microsoft.aspnetcore.app.ref.9.0.23.nupkg.sha512",
+    "/home/admin/.nuget/packages/microsoft.netcore.app.host.linux-x64/9.0.23/microsoft.netcore.app.host.linux-x64.9.0.23.nupkg.sha512"
   ],
   "logs": []
 }
