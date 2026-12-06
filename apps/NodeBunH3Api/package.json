@@ -1,0 +1,16 @@
+{
+    "name": "node-bun-h3-api",
+    "version": "0.1.0",
+    "type": "module",
+    "scripts": {
+        "start": "bun run src/index.ts"
+    },
+    "dependencies": {
+        "crossws": "0.4.17",
+        "h3": "2.0.8",
+        "postgres": "3.4.4"
+    },
+    "devDependencies": {
+        "@types/bun": "latest"
+    }
+}

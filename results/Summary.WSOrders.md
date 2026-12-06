@@ -1,6 +1,6 @@
 # WS Orders Performance Test Results — Summary
 
-**Generated**: 2026-12-06 00:20:44 UTC
+**Generated**: 2026-12-06 15:16:46 UTC
 **Test Command**: `k6 run --vus 120 --duration 20s ws://127.0.0.1:PORT/ws/orders`
 
 **Test Configuration**:
@@ -45,7 +45,12 @@
 | JS Bun NestJS Express          | 8053 | 2,182.78   | 32.350822ms  | 76ms        | 43,739         | N/A          | 59.07MiB |
 | JS Bun Express                 | 8049 | 2,152.86   | 32.748789ms  | 292ms       | 43,181         | N/A          | 57.25MiB |
 | JS Bun Hono                    | 8051 | 2,145.53   | 34.500369ms  | 339ms       | 43,006         | N/A          | 44.48MiB |
+| JS Node H3 Cluster             | 8107 | 2,141.21\* | 26.140496ms  | 83ms        | 42,919         | N/A          | 65.38MiB |
+| JS Node H3                     | 8104 | 2,120.00\* | 198.181818ms | 333ms       | 42,479         | N/A          | 33.27MiB |
+| JS Deno H3                     | 8106 | 2,111.57\* | 308.712ms    | 388ms       | 42,321         | N/A          | 52.05MiB |
+| JS Bun H3                      | 8105 | 2,109.37\* | 238.639344ms | 302ms       | 42,276         | N/A          | 28.11MiB |
 | JS Deno Parallel               | 8048 | 2,091.08   | 31.836479ms  | 383ms       | 41,912         | N/A          | 200.4MiB |
+| JS Bun H3 Cluster              | 8108 | 2,076.00\* | 196.282609ms | 320ms       | 41,614         | N/A          | 52.71MiB |
 | JS Bun Elysia                  | 8086 | 2,044.21   | 34.065384ms  | 341ms       | 40,993         | N/A          | 83.29MiB |
 | JS Bun NestJS Fastify          | 8054 | 2,032.36   | 37.720789ms  | 130ms       | 40,749         | N/A          | 63.37MiB |
 | PHP Laravel                    | 8037 | 1,996.33\* | 20.482718ms  | 192ms       | 40,083         | N/A          | 80.97MiB |

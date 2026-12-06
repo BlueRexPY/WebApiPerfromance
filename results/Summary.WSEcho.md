@@ -1,6 +1,6 @@
 # WS Echo Performance Test Results — Summary
 
-**Generated**: 2026-12-06 00:20:43 UTC
+**Generated**: 2026-12-06 15:16:46 UTC
 **Test Command**: `k6 run --vus 120 --duration 20s ws://127.0.0.1:PORT/ws/echo`
 
 **Test Configuration**:
@@ -16,8 +16,11 @@
 | JS Bun Nitro Cluster           | 8095 | 96,364.29\* | 0ms         | 0ms         | 1,927,736      | N/A          | 53.19MiB |
 | JS Node Bun Cluster            | 8047 | 3,360.19\*  | 1.05131ms   | 26ms        | 67,336         | N/A          | 44.36MiB |
 | C++ Drogon                     | 8017 | 3,343.73\*  | 1.184897ms  | 42ms        | 67,032         | N/A          | 72.95MiB |
+| JS Bun H3 Cluster              | 8108 | 3,283.06\*  | 2.380017ms  | 26ms        | 65,786         | N/A          | 48.65MiB |
+| JS Bun H3                      | 8105 | 3,253.24\*  | 3.86626ms   | 16ms        | 65,212         | N/A          | 24.43MiB |
 | JS Bun Nitro                   | 8094 | 3,252.29\*  | 3.192332ms  | 35ms        | 65,169         | N/A          | 18.09MiB |
 | PHP Swoole                     | 8028 | 3,143.74\*  | 2.961654ms  | 72ms        | 63,035         | N/A          | 49.2MiB  |
+| JS Deno H3                     | 8106 | 3,099.91\*  | 6.65428ms   | 23ms        | 62,138         | N/A          | 34.66MiB |
 | C# .NET AOT                    | 8013 | 3,049.43    | 8.043334ms  | 63ms        | 61,136         | N/A          | 60.82MiB |
 | JS Node Nitro                  | 8089 | 3,013.74\*  | 0.419562ms  | 31ms        | 60,408         | N/A          | 33.17MiB |
 | JS Node AdonisJS Cluster       | 8091 | 3,001.26\*  | 0ms         | 0ms         | 60,182         | N/A          | 121.4MiB |
@@ -26,6 +29,8 @@
 | C# Carter AOT                  | 8036 | 2,961.26    | 9.970103ms  | 118ms       | 59,346         | N/A          | 57.62MiB |
 | Rust Axum                      | 8022 | 2,949.83    | 9.369969ms  | 157ms       | 59,113         | N/A          | 9.691MiB |
 | JS Node AdonisJS               | 8088 | 2,945.31\*  | 0ms         | 0ms         | 59,024         | N/A          | 49.56MiB |
+| JS Node H3                     | 8104 | 2,881.35\*  | 0.377907ms  | 13ms        | 57,762         | N/A          | 19.93MiB |
+| JS Node H3 Cluster             | 8107 | 2,846.63\*  | 0.700561ms  | 77ms        | 57,053         | N/A          | 52.7MiB  |
 | Erlang Cowboy                  | 8010 | 2,773.64\*  | 0.739617ms  | 21ms        | 55,598         | N/A          | 94.12MiB |
 | Elixir Plug                    | 8034 | 2,728.58\*  | 9.978801ms  | 27ms        | 54,709         | N/A          | 158MiB   |
 | JS Node Nitro Cluster          | 8093 | 2,722.21\*  | 0.820072ms  | 78ms        | 54,554         | N/A          | 89.02MiB |

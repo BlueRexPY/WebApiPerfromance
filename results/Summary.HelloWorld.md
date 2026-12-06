@@ -1,6 +1,6 @@
 # Hello World Performance Test Results — Summary
 
-**Generated**: 2026-12-06 00:14:44 UTC
+**Generated**: 2026-12-06 15:16:46 UTC
 **Test Command**: `wrk -t 2 -c 120 -d 20s http://127.0.0.1:PORT/`
 
 **Test Configuration**:
@@ -16,6 +16,7 @@
 | ------------------------------ | ---- | ---------- | ----------- | ----------- | -------------- | ------------ | -------- |
 | Rust Actix                     | 8005 | 204,901.52 | 563.69us    | 51.45ms     | 4,098,380      | 26.38MB      | 5.477MiB |
 | Haskell Servant                | 8006 | 185,813.73 | 703.71us    | 84.63ms     | 3,716,357      | 33.85MB      | 297.1MiB |
+| JS Bun H3 Cluster              | 8108 | 169,114.82 | 745.42us    | 33.67ms     | 3,384,755      | 24.03MB      | 27.31MiB |
 | JS Deno Parallel               | 8048 | 167,880.22 | 841.65us    | 62.51ms     | 3,358,386      | 25.30MB      | 72.3MiB  |
 | Rust Axum                      | 8022 | 160,085.78 | 714.95us    | 47.65ms     | 3,202,007      | 20.61MB      | 3.754MiB |
 | JS Node Fastify Cluster        | 8042 | 154,504.70 | 1.60ms      | 197.81ms    | 3,090,521      | 29.17MB      | 67.56MiB |
@@ -26,10 +27,12 @@
 | JS Bun                         | 8002 | 138,779.81 | 0.99ms      | 89.17ms     | 2,775,838      | 17.87MB      | 61.32MiB |
 | JS Node Bun Cluster            | 8047 | 133,348.37 | 1.37ms      | 53.44ms     | 2,668,839      | 17.17MB      | 44.05MiB |
 | JS Bun Hono                    | 8051 | 130,175.76 | 1.00ms      | 77.87ms     | 2,603,818      | 18.50MB      | 21.14MiB |
+| JS Bun H3                      | 8105 | 128,552.56 | 0.96ms      | 46.55ms     | 2,572,850      | 18.27MB      | 10.37MiB |
 | JS Node Koa Cluster            | 8044 | 128,326.33 | 1.44ms      | 148.60ms    | 2,566,940      | 24.11MB      | 64.74MiB |
 | JS Node NestJS Fastify Cluster | 8046 | 125,338.02 | 1.67ms      | 204.23ms    | 2,507,133      | 23.67MB      | 86.33MiB |
 | JS Bun Koa Cluster             | 8058 | 124,823.41 | 3.10ms      | 133.26ms    | 2,497,100      | 17.86MB      | 126.5MiB |
 | Rust Laravel                   | 8103 | 114,362.49 | 1.05ms      | 35.59ms     | 2,289,307      | 26.72MB      | 19.79MiB |
+| JS Node H3 Cluster             | 8107 | 112,386.01 | 1.77ms      | 180.98ms    | 2,249,983      | 20.79MB      | 67.75MiB |
 | JS Bun Express Cluster         | 8055 | 111,382.24 | 2.99ms      | 84.28ms     | 2,227,946      | 15.93MB      | 124.7MiB |
 | JS Node AdonisJS Cluster       | 8091 | 110,843.26 | 2.19ms      | 217.30ms    | 2,217,420      | 20.82MB      | 116.1MiB |
 | JS Bun Fastify                 | 8050 | 109,846.64 | 1.28ms      | 74.82ms     | 2,197,276      | 15.71MB      | 47.46MiB |
@@ -37,6 +40,7 @@
 | JS Bun Elysia Cluster          | 8087 | 107,099.52 | 1.81ms      | 51.86ms     | 2,142,261      | 15.22MB      | 108.3MiB |
 | JS Bun Hono Cluster            | 8057 | 104,025.87 | 1.65ms      | 63.01ms     | 2,080,852      | 14.78MB      | 52.55MiB |
 | JS Bun NestJS Fastify Cluster  | 8060 | 103,569.44 | 3.32ms      | 84.12ms     | 2,072,523      | 14.82MB      | 161.6MiB |
+| JS Deno H3                     | 8106 | 103,363.16 | 1.20ms      | 50.11ms     | 2,069,377      | 14.69MB      | 51.89MiB |
 | Crystal Kemal                  | 8061 | 101,919.44 | 1.19ms      | 37.71ms     | 2,038,644      | 17.50MB      | 15.11MiB |
 | F# AOT Dapper                  | 8078 | 101,445.39 | 5.68ms      | 77.67ms     | 2,029,641      | 17.99MB      | 16.78MiB |
 | JS Node Fastify                | 8003 | 100,921.74 | 1.64ms      | 245.68ms    | 2,018,702      | 19.06MB      | 90.28MiB |
@@ -56,6 +60,7 @@
 | C# Carter                      | 8035 | 83,960.09  | 4.17ms      | 83.95ms     | 1,679,575      | 14.89MB      | 34.27MiB |
 | JS Node AdonisJS               | 8088 | 82,888.42  | 1.90ms      | 242.47ms    | 1,657,854      | 15.57MB      | 47.29MiB |
 | C# Carter AOT                  | 8036 | 80,958.61  | 5.82ms      | 74.65ms     | 1,619,425      | 14.36MB      | 33.73MiB |
+| JS Node H3                     | 8104 | 78,490.73  | 2.04ms      | 269.06ms    | 1,571,393      | 14.52MB      | 28.01MiB |
 | JS Bun Nitro Cluster           | 8095 | 78,106.64  | 3.98ms      | 92.04ms     | 1,563,030      | 10.06MB      | 100.2MiB |
 | Lua OpenResty                  | 8084 | 78,059.22  | 10.32ms     | 65.02ms     | 1,562,356      | 15.41MB      | 35.21MiB |
 | JS Bun NestJS Express          | 8053 | 76,837.89  | 1.74ms      | 78.85ms     | 1,536,990      | 15.75MB      | 71.61MiB |

@@ -1,6 +1,6 @@
 # Orders Performance Test Results — Summary
 
-**Generated**: 2026-12-06 00:14:44 UTC
+**Generated**: 2026-12-06 15:16:46 UTC
 **Test Command**: `wrk -t 2 -c 120 -d 20s http://127.0.0.1:PORT/orders`
 
 **Test Configuration**:
@@ -40,6 +40,7 @@
 | Zig zap                        | 8024 | 8,331.74   | 27.98ms     | 106.42ms    | 167,054        | 90.92MB      | 35.02MiB |
 | F# .NET AOT                    | 8020 | 8,228.84   | 19.39ms     | 93.36ms     | 164,780        | 88.21MB      | 58.41MiB |
 | F# .NET API                    | 8019 | 8,107.83   | 21.66ms     | 95.25ms     | 162,566        | 86.14MB      | 57.63MiB |
+| JS Bun H3 Cluster              | 8108 | 8,032.89   | 16.22ms     | 387.94ms    | 160,800        | 85.75MB      | 50.68MiB |
 | C# Dapper                      | 8071 | 7,858.15   | 21.71ms     | 114.75ms    | 157,322        | 83.48MB      | 60.66MiB |
 | JS Node Express                | 8014 | 7,062.54   | 21.13ms     | 973.39ms    | 141,295        | 75.79MB      | 104MiB   |
 | Ruby Falcon                    | 8040 | 7,012.41   | 26.65ms     | 733.92ms    | 140,349        | 75.99MB      | 112.8MiB |
@@ -59,6 +60,7 @@
 | Go Laravel                     | 8102 | 5,315.99   | 28.17ms     | 699.65ms    | 106,439        | 58.69MB      | 42.98MiB |
 | JS Node uWS Cluster            | 8068 | 5,155.84   | 24.26ms     | 320.72ms    | 103,135        | 55.10MB      | 82.21MiB |
 | PHP Laravel                    | 8037 | 5,143.62   | 32.29ms     | 194.11ms    | 103,057        | 56.01MB      | 65.89MiB |
+| JS Bun H3                      | 8105 | 4,946.92   | 27.96ms     | 566.15ms    | 99,029         | 52.81MB      | 25.56MiB |
 | Go Chi                         | 8023 | 4,929.02   | 36.65ms     | 653.67ms    | 98,804         | 54.04MB      | 62.18MiB |
 | Go net/http                    | 8032 | 4,927.33   | 36.62ms     | 677.12ms    | 98,605         | 54.02MB      | 59.77MiB |
 | JS Node Express Cluster        | 8041 | 4,784.64   | 26.83ms     | 497.11ms    | 95,720         | 51.34MB      | 92.03MiB |
@@ -73,9 +75,11 @@
 | Python BlackSheep              | 8097 | 4,211.39   | 31.25ms     | 156.88ms    | 84,248         | 45.81MB      | 167.3MiB |
 | JS Bun Fastify                 | 8050 | 4,174.03   | 32.39ms     | 616.92ms    | 83,500         | 44.60MB      | 74.01MiB |
 | JS Node NestJS Express Cluster | 8045 | 4,094.54   | 31.76ms     | 833.64ms    | 81,911         | 44.20MB      | 109.9MiB |
+| JS Node H3 Cluster             | 8107 | 4,013.63   | 31.70ms     | 478.90ms    | 80,347         | 43.02MB      | 96.96MiB |
 | JS Node Fastify                | 8003 | 3,846.61   | 35.55ms     | 701.60ms    | 76,981         | 41.28MB      | 108.2MiB |
 | Python Litestar                | 8000 | 3,776.86   | 34.83ms     | 162.60ms    | 75,553         | 41.09MB      | 197.5MiB |
 | JS Node Koa                    | 8038 | 3,750.58   | 33.74ms     | 765.63ms    | 75,029         | 40.25MB      | 47.28MiB |
+| JS Deno H3                     | 8106 | 3,636.16   | 35.38ms     | 455.93ms    | 72,847         | 38.82MB      | 62.6MiB  |
 | JS Bun Nitro                   | 8094 | 3,619.69   | 36.16ms     | 558.55ms    | 72,483         | 38.63MB      | 68.93MiB |
 | JS Node Nitro                  | 8089 | 3,525.11   | 37.25ms     | 907.33ms    | 70,589         | 37.78MB      | 52.5MiB  |
 | C# EF Core                     | 8070 | 3,502.58   | 39.30ms     | 204.96ms    | 70,255         | 37.21MB      | 91.77MiB |
@@ -89,6 +93,7 @@
 | JS Bun AdonisJS                | 8090 | 3,091.47   | 41.59ms     | 568.84ms    | 61,868         | 33.04MB      | 114.8MiB |
 | JS Node Hono                   | 8039 | 3,068.89   | 40.59ms     | 706.47ms    | 61,399         | 32.89MB      | 49.7MiB  |
 | COBOL GnuCOBOL                 | 8081 | 2,941.64   | 43.00ms     | 100.59ms    | 58,872         | 31.87MB      | 21.09MiB |
+| JS Node H3                     | 8104 | 2,926.82   | 42.76ms     | 487.73ms    | 58,603         | 31.37MB      | 48.7MiB  |
 | JS Node NestJS Express         | 8029 | 2,785.96   | 49.84ms     | 1.23s       | 55,753         | 30.07MB      | 53.66MiB |
 | JS Node AdonisJS               | 8088 | 2,558.87   | 48.73ms     | 570.89ms    | 51,192         | 27.46MB      | 64.14MiB |
 | F# EF Core                     | 8076 | 2,532.90   | 49.01ms     | 295.17ms    | 50,838         | 26.91MB      | 104.4MiB |

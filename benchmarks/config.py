@@ -349,6 +349,11 @@ SERVICES: dict[str, Service] = {
         Service("pythonblacksheep", 8097, "Python BlackSheep", "PythonBlackSheep"),
         Service("golaravel", 8102, "Go Laravel", "GoLaravel"),
         Service("rustlaravel", 8103, "Rust Laravel", "RustLaravel"),
+        Service("nodeh3api", 8104, "JS Node H3", "NodeH3Api"),
+        Service("bunh3api", 8105, "JS Bun H3", "NodeBunH3Api"),
+        Service("denoh3api", 8106, "JS Deno H3", "NodeDenoH3Api"),
+        Service("nodeh3clusterapi", 8107, "JS Node H3 Cluster", "NodeH3ClusterApi"),
+        Service("bunh3clusterapi", 8108, "JS Bun H3 Cluster", "NodeBunH3ClusterApi"),
     ]
 }
 

@@ -144,6 +144,11 @@ python -m benchmarks stop
 | pythonblacksheep         | 8097 |
 | golaravel                | 8102 |
 | rustlaravel              | 8103 |
+| nodeh3api                | 8104 |
+| bunh3api                 | 8105 |
+| denoh3api                | 8106 |
+| nodeh3clusterapi         | 8107 |
+| bunh3clusterapi          | 8108 |
 
 ## Test Types
 

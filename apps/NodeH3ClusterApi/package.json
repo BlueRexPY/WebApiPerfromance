@@ -1,0 +1,10 @@
+{
+    "name": "node-h3-cluster-api",
+    "version": "0.1.0",
+    "type": "module",
+    "dependencies": {
+        "crossws": "0.4.17",
+        "h3": "2.0.8",
+        "postgres": "3.4.4"
+    }
+}
