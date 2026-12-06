@@ -2236,6 +2236,71 @@ services:
     networks:
       - webapi-network
 
+  golaravel:
+    build: ./apps/GoLaravel
+    ports:
+      - "8102:8000"
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-apiuser}:${POSTGRES_PASSWORD:-apipassword}@db:5432/${POSTGRES_DB:-ordersdb}
+      APP_KEY: "base64:EImH/wvUKd5BTMowzLmbj6Lqd2yb0Q62QpUdKUrdrTU="
+      APP_URL: http://127.0.0.1:8102
+      APP_ENV: production
+      APP_DEBUG: "false"
+      LOG_LEVEL: error
+      SESSION_DRIVER: memory
+      CACHE_STORE: memory
+      BROADCAST_CONNECTION: discard
+      QUEUE_CONNECTION: sync
+      FEATURE_STORE: memory
+      WORKFLOW_STORE: memory
+      DB_MAX_CONNECTIONS: "120"
+    depends_on:
+      db:
+        condition: service_healthy
+    deploy:
+      resources:
+        limits:
+          cpus: "2.0"
+          memory: 1G
+        reservations:
+          cpus: "1.0"
+          memory: 512M
+    networks:
+      - webapi-network
+
+  rustlaravel:
+    build: ./apps/RustLaravel
+    ports:
+      - "8103:8000"
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-apiuser}:${POSTGRES_PASSWORD:-apipassword}@db:5432/${POSTGRES_DB:-ordersdb}
+      DB_CONNECTION: postgres
+      APP_KEY: "base64:EImH/wvUKd5BTMowzLmbj6Lqd2yb0Q62QpUdKUrdrTU="
+      APP_URL: http://127.0.0.1:8103
+      APP_ENV: production
+      APP_DEBUG: "false"
+      LOG_LEVEL: error
+      SESSION_DRIVER: memory
+      CACHE_STORE: memory
+      BROADCAST_CONNECTION: discard
+      QUEUE_CONNECTION: sync
+      FEATURE_STORE: memory
+      WORKFLOW_STORE: memory
+      DB_MAX_CONNECTIONS: "120"
+    depends_on:
+      db:
+        condition: service_healthy
+    deploy:
+      resources:
+        limits:
+          cpus: "2.0"
+          memory: 1G
+        reservations:
+          cpus: "1.0"
+          memory: 512M
+    networks:
+      - webapi-network
+
 volumes:
   postgres_data:
   prometheus_data:

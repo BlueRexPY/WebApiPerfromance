@@ -347,6 +347,8 @@ SERVICES: dict[str, Service] = {
         ),
         Service("goechoapi", 8096, "Go Echo", "GoEcho", grpc_port=9096),
         Service("pythonblacksheep", 8097, "Python BlackSheep", "PythonBlackSheep"),
+        Service("golaravel", 8102, "Go Laravel", "GoLaravel"),
+        Service("rustlaravel", 8103, "Rust Laravel", "RustLaravel"),
     ]
 }
 

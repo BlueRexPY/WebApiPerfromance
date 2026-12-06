@@ -101,6 +101,7 @@ def write_result(
 | Total Requests | {wrk_result.total_requests:,} |
 | Transfer/sec | {wrk_result.transfer_per_sec} |
 | Port | {port} |
+{mem_section}
 {stats_section}
 ## Raw Output
 

@@ -1,6 +1,6 @@
 # Hello World Performance Test Results — Summary
 
-**Generated**: 2026-05-31 18:25:38 UTC
+**Generated**: 2026-12-06 00:14:44 UTC
 **Test Command**: `wrk -t 2 -c 120 -d 20s http://127.0.0.1:PORT/`
 
 **Test Configuration**:
@@ -29,6 +29,7 @@
 | JS Node Koa Cluster            | 8044 | 128,326.33 | 1.44ms      | 148.60ms    | 2,566,940      | 24.11MB      | 64.74MiB |
 | JS Node NestJS Fastify Cluster | 8046 | 125,338.02 | 1.67ms      | 204.23ms    | 2,507,133      | 23.67MB      | 86.33MiB |
 | JS Bun Koa Cluster             | 8058 | 124,823.41 | 3.10ms      | 133.26ms    | 2,497,100      | 17.86MB      | 126.5MiB |
+| Rust Laravel                   | 8103 | 114,362.49 | 1.05ms      | 35.59ms     | 2,289,307      | 26.72MB      | 19.79MiB |
 | JS Bun Express Cluster         | 8055 | 111,382.24 | 2.99ms      | 84.28ms     | 2,227,946      | 15.93MB      | 124.7MiB |
 | JS Node AdonisJS Cluster       | 8091 | 110,843.26 | 2.19ms      | 217.30ms    | 2,217,420      | 20.82MB      | 116.1MiB |
 | JS Bun Fastify                 | 8050 | 109,846.64 | 1.28ms      | 74.82ms     | 2,197,276      | 15.71MB      | 47.46MiB |
@@ -70,6 +71,7 @@
 | Crystal Lucky                  | 8062 | 66,714.76  | 1.80ms      | 21.13ms     | 1,334,446      | 16.03MB      | 14.34MiB |
 | C# EF Core AOT                 | 8069 | 65,272.32  | 6.33ms      | 93.57ms     | 1,305,667      | 11.58MB      | 52.84MiB |
 | F# .NET AOT                    | 8020 | 65,174.10  | 5.84ms      | 76.28ms     | 1,303,753      | 11.56MB      | 34.91MiB |
+| Go Laravel                     | 8102 | 59,901.78  | 2.19ms      | 52.69ms     | 1,199,236      | 14.00MB      | 16.29MiB |
 | JS Node Koa                    | 8038 | 57,831.27  | 2.62ms      | 306.44ms    | 1,156,768      | 10.86MB      | 26.36MiB |
 | C++ Drogon                     | 8017 | 57,398.12  | 13.89ms     | 72.96ms     | 1,148,704      | 9.42MB       | 15.43MiB |
 | C# Carter EF Core              | 8072 | 55,641.79  | 7.58ms      | 84.43ms     | 1,114,093      | 9.87MB       | 32.57MiB |
@@ -79,6 +81,7 @@
 | Zig zap                        | 8024 | 46,060.17  | 14.64ms     | 78.95ms     | 922,067        | 8.79MB       | 31.94MiB |
 | JS Node Hono                   | 8039 | 42,931.40  | 3.86ms      | 420.64ms    | 858,748        | 7.45MB       | 28.5MiB  |
 | JS Node Express Cluster        | 8041 | 41,453.36  | 4.91ms      | 301.45ms    | 829,224        | 7.79MB       | 85.52MiB |
+| PHP Laravel                    | 8037 | 41,117.34  | 18.16ms     | 82.24ms     | 823,137        | 7.33MB       | 58.35MiB |
 | Swift Vapor                    | 8012 | 39,226.07  | 3.14ms      | 89.18ms     | 784,615        | 6.51MB       | 38.1MiB  |
 | COBOL GnuCOBOL                 | 8081 | 37,180.36  | 2.35ms      | 49.67ms     | 744,322        | 4.15MB       | 20.85MiB |
 | C libuv                        | 8031 | 36,984.32  | 2.60ms      | 40.81ms     | 740,036        | 4.13MB       | 4.035MiB |
@@ -105,7 +108,6 @@
 | Ada (GNAT.Sockets)             | 8079 | 11,495.25  | 13.88ms     | 79.92ms     | 230,215        | 1.28MB       | 3.809MiB |
 | Fortran GFortran               | 8083 | 5,468.92   | 25.08ms     | 76.96ms     | 109,588        | 624.87KB     | 5.504MiB |
 | Ruby Sinatra                   | 8033 | 3,419.24   | 132.06ms    | 700.13ms    | 68,422         | 440.74KB     | 63.75MiB |
-| PHP Laravel                    | 8037 | 3,299.74   | 45.12ms     | 281.49ms    | 66,111         | 712.15KB     | 156.8MiB |
 | Ruby Rails                     | 8015 | 3,103.00   | 44.47ms     | 1.16s       | 62,156         | 869.69KB     | 296.5MiB |
 | Python Flask                   | 8067 | 2,727.53\* | 40.40ms     | 232.01ms    | 54,601         | 460.80KB     | 89.76MiB |
 | Pascal fpWeb                   | 8082 | 2,194.52\* | 236.76ms    | 1.90s       | 43,899         | 246.46KB     | 3.758MiB |

@@ -1,35 +1,35 @@
 # PHP Laravel — Hello World Benchmark
 
-**Tested**: 2026-02-21 05:37:48 UTC
+**Tested**: 2026-12-06 00:05:37 UTC
 **Command**: `wrk -t 2 -c 120 -d 20s http://127.0.0.1:8037/`
 
 ## Summary
 
-| Metric         | Value    |
-| -------------- | -------- |
-| Requests/sec   | 3,299.74 |
-| Avg Latency    | 45.12ms  |
-| Max Latency    | 281.49ms |
-| Total Requests | 66,111   |
-| Transfer/sec   | 712.15KB |
-| Port           | 8037     |
-
-## Thread Stats
-
-| Stat    | Avg     | Stdev   | Max      | +/- Stdev |
-| ------- | ------- | ------- | -------- | --------- |
-| Latency | 45.12ms | 45.87ms | 281.49ms | 89.59%    |
-| Req/Sec | 1.66k   | 367.33  | 3.71k    | 72.75%    |
+| Metric | Value |
+| --- | --- |
+| Requests/sec | 41,117.34 |
+| Avg Latency | 18.16ms |
+| Max Latency | 82.24ms |
+| Total Requests | 823,137 |
+| Transfer/sec | 7.33MB |
+| Port | 8037 |
 
 ## Resource Usage
 
-| Metric       | Value    |
-| ------------ | -------- |
-| Memory Usage | 156.8MiB |
-| Memory Limit | 1GiB     |
-| Memory %     | 15.31%   |
-| CPU %        | 1.50%    |
-| PIDs         | 13       |
+| Metric | Value |
+| --- | --- |
+| Memory Usage | 58.35MiB |
+| Memory Limit | 1GiB |
+| Memory % | 5.70% |
+| CPU % | 0.13% |
+| PIDs | 65 |
+
+## Thread Stats
+
+| Stat | Avg | Stdev | Max | +/- Stdev |
+| --- | --- | --- | --- | --- |
+| Latency | 18.16ms | 24.67ms | 82.24ms | 79.34% |
+| Req/Sec | 20.69k | 5.09k | 35.91k | 64.25% |
 
 ## Raw Output
 
@@ -37,9 +37,9 @@
 Running 20s test @ http://127.0.0.1:8037/
   2 threads and 120 connections
   Thread Stats   Avg      Stdev     Max   +/- Stdev
-    Latency    45.12ms   45.87ms 281.49ms   89.59%
-    Req/Sec     1.66k   367.33     3.71k    72.75%
-  66111 requests in 20.04s, 13.93MB read
-Requests/sec:   3299.74
-Transfer/sec:    712.15KB
+    Latency    18.16ms   24.67ms  82.24ms   79.34%
+    Req/Sec    20.69k     5.09k   35.91k    64.25%
+  823137 requests in 20.02s, 146.80MB read
+Requests/sec:  41117.34
+Transfer/sec:      7.33MB
 ```

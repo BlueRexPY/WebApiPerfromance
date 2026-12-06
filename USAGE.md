@@ -142,6 +142,8 @@ python -m benchmarks stop
 | bunnitroclusterapi       | 8095 |
 | goechoapi                | 8096 |
 | pythonblacksheep         | 8097 |
+| golaravel                | 8102 |
+| rustlaravel              | 8103 |
 
 ## Test Types
 

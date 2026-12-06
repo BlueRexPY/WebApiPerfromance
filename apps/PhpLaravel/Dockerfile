@@ -33,8 +33,8 @@ COPY --from=composer:2 /usr/bin/composer /usr/bin/composer
 
 WORKDIR /app
 
-# Bootstrap a minimal Laravel 11 project (production deps only)
-RUN composer create-project --prefer-dist laravel/laravel . "^11.0" \
+# Bootstrap a minimal Laravel project (production deps only)
+RUN composer create-project --prefer-dist laravel/laravel . "^13.0" \
     --no-dev --no-interaction --quiet
 
 # Install Laravel Octane (Swoole driver)
